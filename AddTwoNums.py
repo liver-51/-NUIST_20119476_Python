@@ -1,8 +1,7 @@
 # Add Two Numbers in Python
-# Author: Zhang Liwen
+# Author: Your Name
 # Using a function
 def add(a, b):
-    # converting input to float and adding
     result = float(a) + float(b)
     return result
 
